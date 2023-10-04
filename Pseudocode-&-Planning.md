@@ -33,4 +33,6 @@ backboardLocation = scan for location backboard
           (adds 10 points)
 ```
 
-//field maps here
+field map```
+
+![image](https://github.com/BeaverBots13601/CenterStage/assets/146041509/8af61cac-bec0-4525-85ad-518330baafe1)
