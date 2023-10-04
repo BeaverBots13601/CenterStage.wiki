@@ -36,3 +36,5 @@ backboardLocation = scan for location backboard
 field map```
 
 ![image](https://github.com/BeaverBots13601/CenterStage/assets/146041509/8af61cac-bec0-4525-85ad-518330baafe1)
+
+![Screenshot 2023-10-04 4 48 09 PM](https://github.com/BeaverBots13601/CenterStage/assets/146041509/a8f7c556-cb82-45bc-bb0c-306449180281)
