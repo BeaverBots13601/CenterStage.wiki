@@ -1,6 +1,6 @@
 Pseudocode:
 ```
-backboardLocation = scan for location backboard
+   backboardLocation = scan for location backboard
    aprilLocation = scan for location of april tag
    propLocation = scan for prop location
     
@@ -10,9 +10,14 @@ backboardLocation = scan for location backboard
    pixelPlacement
           find - propLocation
           go to - propLocation (mover forward 1.5 feet)
-               if: left (rotate -90 move 0.5-0.2 foot forward)
-               if: center (move 0.5-0.2 foot forward)
-               if: right - (rotate 90 move 0.5-0.2 foot forward)
+               if  propLocation = left
+                         rotate -90
+                         move 0.5 - 0.2 feet (forward)
+               if propLocation = center (move 0.5-0.2 foot forward)
+                         move 0.5-0.2 foot (forward)
+               if propLocation = right -
+                         rotate 90
+                         move 0.5-0.2 foot (forward)
           arm.releasePixel          (adds 20 points)
     backboardPixel
           rotate 90/-90 degrees to be toward backboard
@@ -20,9 +25,9 @@ backboardLocation = scan for location backboard
           make sure we will not hit another robot
           move right/left 1 ft to find the closest apriltag
           go to - backboardLocation
-                 if aprilLocation left
+                 if aprilLocation = left
                     rotate (-x) go to left
-                 if else aprilLocation right
+                 if else aprilLocation = right
                      rotate (x) go to right
                  else
                      move (forward)
@@ -33,6 +38,6 @@ backboardLocation = scan for location backboard
           (adds 10 points)
 ```
 
-field map```
+field map
 
 ![Screenshot 2023-10-04 4 48 09 PM](https://github.com/BeaverBots13601/CenterStage/assets/146041509/a8f7c556-cb82-45bc-bb0c-306449180281)
